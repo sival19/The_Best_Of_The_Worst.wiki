@@ -1,7 +1,7 @@
 ## Uge xx
-### Tirsdag XX-XX-XXXX - Vejledermøde
+### Tirsdag/Fredag XX-XX-XXXX
 
-**Sted:** Studiezone 1, gruppelokale
+**Sted:** Discord
 
 **Tidspunkt:** 08:00 - 14:00
 
@@ -9,6 +9,6 @@
 
 **Dagsorden:** 
 
-**Tilstede:** Nicklas, Jeppe, Sharmarke, Simon, Kasper
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
 
 **Referat:** 
