@@ -35,7 +35,7 @@
 
 **Sted:** Discord
 
-**Tidspunkt:** 08:00 - 14:00
+**Tidspunkt:** 08:00 - 11:45
 
 **Forberedelse:** Ingen
 
