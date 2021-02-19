@@ -48,3 +48,36 @@
 **Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
 
 **Referat:** Vi har alle fået vores Belbin test og kunne dermed finde frem til og diskutere vores roller, styrker og svagheder. Vi fik færdiggjort projektforslag og sendt det afsted til vejleder. Tilmed kiggede vi yderligere på vores krav endnu engang.
+
+## Uge 7
+### Tirsdag 16-02-2021
+
+**Sted:** Discord
+
+**Tidspunkt:** 08:00 - 14:00
+
+**Forberedelse:** Ingen
+
+**Dagsorden:** 
+- Godkendelse af projektforslag
+- Belbins teamroller
+- Review af krav prioriteringen
+- yderligere punkter:
+- Gennemgåelse af punkter i inception fasen.
+
+
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat:** Vi fik godkendt projektforslaget og der blev startet på inceptionsfasen. Grundet mangel på viden om krav, blev der taget hul i problemanalysen og startet på et problemtræ. Der blev desuden diskuteret inceptionsanalysen igennem, og Lavet TO-DO's på trello der kunne arbejdes med allerede nu.
+**Referat af vejledermøde:**
+- Undgå at der blevet rettet helt igennem et dokument uden en persons accecpt, lade være plads til folk. Redaktør feltet kan folk have forskellige steder, hvor hver person står for et punkt og kan udfolde sig.  
+- Vi skal gå i gang med indledningen og problemanalysen. 
+- Brug Chicago referencerliste: hovedregel referencer er en del af teksten. Referer det direkte ”ifølge dr. Dennis (1.2)”, ikke specifikke sidetal. 
+- Teamskanal privat. Inviter vejleder. 
+- Vejledermøde 8.45 og 9.45
+- Databaser: lave et sql dokument, der har koden for at slette og tilføje og al vores data, i stedet for noget vildere som en Arduino der kør en server. 
+- Lave et problemtræ, lave et verb noun analyse.
+- Projektets risici: Raid: ”risk, assumptions, issues dependency ”: 
+- Fagsprog går tabt på engelsk, til kundemøder skal vi suge til sig af fagtermer. Credit management system, kredit håndterings system. Husk vi arbejder med en dansk kunde og skal udarbejde et dansk projekt. 
+- Spørge Lone om der Findes den danske version af projektcasen.  
