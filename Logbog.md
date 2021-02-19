@@ -82,3 +82,28 @@
 - Projektets risici: Raid: ”risk, assumptions, issues dependency ”: 
 - Fagsprog går tabt på engelsk, til kundemøder skal vi suge til sig af fagtermer. Credit management system, kredit håndterings system. Husk vi arbejder med en dansk kunde og skal udarbejde et dansk projekt. 
 - Spørge Lone om der Findes den danske version af projektcasen.  
+
+
+## Uge 7
+### Fredag 19-02-2021
+
+**Sted:** Discord
+
+**Tidspunkt:** 08:00 - 12:00
+
+**Forberedelse:** Ingen
+
+**Dagsorden:** 
+- arbejde videre med problemtræ
+- udarbejde faglig vidensgrundlag
+- skrive en indledning og formål for inceptionsfase
+
+
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat:** 
+-	Udarbejdet et færdigt udkast af problemtræet som skal bygges mere og tilføjes til senere.
+-	Påbegyndte faglig vidensgrundlag med henblik på at besvare underspørgsmål.
+-	Da der stadig en del elementer i inceptionsfasen der usikkerhed omkring, ventes der til d.22 til der læres mere omkring krav i GSE. Problem
+-	Spørgsmål blev skrevet på dagsorden for vejledermødet i næste uge.
