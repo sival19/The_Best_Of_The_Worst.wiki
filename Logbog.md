@@ -70,6 +70,7 @@
 **Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
 
 **Referat:** Vi fik godkendt projektforslaget og der blev startet på inceptionsfasen. Grundet mangel på viden om krav, blev der taget hul i problemanalysen og startet på et problemtræ. Der blev desuden diskuteret inceptionsanalysen igennem, og Lavet TO-DO's på trello der kunne arbejdes med allerede nu.
+
 **Referat af vejledermøde:**
 - Undgå at der blevet rettet helt igennem et dokument uden en persons accecpt, lade være plads til folk. Redaktør feltet kan folk have forskellige steder, hvor hver person står for et punkt og kan udfolde sig.  
 - Vi skal gå i gang med indledningen og problemanalysen. 
