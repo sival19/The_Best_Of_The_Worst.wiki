@@ -76,7 +76,7 @@
 - Vi skal gå i gang med indledningen og problemanalysen. 
 - Brug Chicago referencerliste: hovedregel referencer er en del af teksten. Referer det direkte ”ifølge dr. Dennis (1.2)”, ikke specifikke sidetal. 
 - Teamskanal privat. Inviter vejleder. 
-- Vejledermøde 8.45 og 9.45
+- Vejledermøde 9.45- 10:20
 - Databaser: lave et sql dokument, der har koden for at slette og tilføje og al vores data, i stedet for noget vildere som en Arduino der kør en server. 
 - Lave et problemtræ, lave et verb noun analyse.
 - Projektets risici: Raid: ”risk, assumptions, issues dependency ”: 
