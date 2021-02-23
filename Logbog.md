@@ -107,3 +107,31 @@
 -	Påbegyndte faglig vidensgrundlag med henblik på at besvare underspørgsmål.
 -	Da der stadig en del elementer i inceptionsfasen der usikkerhed omkring, ventes der til d.22 til der læres mere omkring krav i GSE. Problem
 -	Spørgsmål blev skrevet på dagsorden for vejledermødet i næste uge.
+
+## Uge 8
+### Tirsdag 23-02-2021
+
+**Sted:** Discord/Teams
+
+**Tidspunkt:** 08:00 - 14:00
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+Beskeder fra vejleder*
+Problemformulering*
+Problemtræ *
+Kravspecifikation *
+Verb/Noun *
+Faglige vidensgrundlag *
+forberedelse til møde med TV2, hvordan.
+Evt. 
+efter vejledermøde
+Nye aktionspunkter til næste møde. Hvem gør hvad.
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat:** 
+-	Gruppe B fik udarbejdet en programspecifikation ud fra casen
+-	Gruppe A arbejdede på Use Cases
+-	Vi havde et rigtig godt vejledermøde med god konstruktiv feedback
