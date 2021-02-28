@@ -131,7 +131,31 @@ Nye aktionspunkter til næste møde. Hvem gør hvad.
 
 **Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
 
-**Referat:** 
+**Referat Gruppearbejde:** 
 -	Gruppe B fik udarbejdet en programspecifikation ud fra casen
 -	Gruppe A arbejdede på Use Cases
--	Vi havde et rigtig godt vejledermøde med god konstruktiv feedback
+
+**Referat Vejledermøde:** 
+Use case model for projekt:
+-	Aktør: tv producere og associerede, almindelig borgere der vil se credits på programmer de ser, den finans ansvarlige department, system administrator:
+-	Fokus på projekt. Frem os selv, frem for vores fag. Sproglige formuleringer skal omhandle projektet. Problem området i rapporten skal omhandle projektet, ikke forklare hvad et brugsmønster diagram er. 
+TV2 møde
+-	Have spørgsmål klar. Prioriterede spørgsmål. 
+-	Kerneproblem der bliver løst, hvordan skal det løses, er der mangler, er der antagelser, misforståelser. 
+-	Hvad der det vigtigste at få færdigt. Stil åbne spørgsmål, have diagram klar til at kunne vise. 
+-	8.00 møde med tv2
+
+Inceptions dokument generelt: 
+-	35 sider, bliver målt på antal tegn. 
+-	Risici normale risici items, side 348 figur 12.4, måde at opstille risici. Fortæller hvad risikoen er, hvad har vi gjort for at ungå, low high medium 1-5 sandsynligheden og alvorligheden hvis det sker. 2 tal gange med hinanden risk score. 1- 25 skala. 
+-	Hvis ting ikke virker som en risici, så spørg hvorfor er det, 5 niveauer, så finder man problemet.
+-	Afklaringer med tv2 om der er nogle risici
+Til vores rapport:
+-	Software definitionen er alt for dækkende, og vejleder mener vi skal gå med definitionen af software at det er et program alene. 
+-	Besvarelserne af underspørgsmål skal ikke ske i dokumentet-
+-	Faglige vidensgrundlag: rapporten skal skrives til software-ingeniør, så begrebsdefinitioner skal være ifh til emnet i projektet. 
+-	”ifh til vores undervisning har vi teknikker og metoder”, der skal ikke skrives i dokumentet om vores undervisning, det skal være emne fokuseret TV2, kreditering business osv
+-	Der kan godt laves verb noun analyse, vi laver en programspecifikation. Og vi skal lave en analyse klassediagram, på kernen af systemet. Opdater det iforhold til hvis efter mødet er der nye ting. 
+-	Moscow efter at vi har lavet use case liste, på use cases og ikke funktionelle krav
+-	Use cases kan godt være i mindre bider. I den fully dressed så kan man referer dem. (Lone sagde i inceptionsfasen skal kun de vigtigste use cases være med og i generelle formuleringer frem for specifikke)
+
