@@ -159,3 +159,28 @@ Til vores rapport:
 -	Moscow efter at vi har lavet use case liste, på use cases og ikke funktionelle krav
 -	Use cases kan godt være i mindre bider. I den fully dressed så kan man referer dem. (Lone sagde i inceptionsfasen skal kun de vigtigste use cases være med og i generelle formuleringer frem for specifikke)
 
+
+
+## Uge 8
+### Fredag 26-02-2021
+
+**Sted:** Discord
+
+**Tidspunkt:** 08:00 - 12:00
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+Diskuter use cases og program funktionalitet, "Hvad skal vores program gøre og hvordan*
+TV2 Møde spørgsmål*
+Nye aktionspunkter til næste møde:
+Vi skal aflevere Inceptions Dokumentet d.19/03, derfor skal vi blive færdig med et par ting:
+- Uge 9: Krav og prioritering skal færdiggøres. Til mødet skal vi derfor have snakket om de funktionelle og ikke funktionelle krav og om Use cases og diagrammet er som det skal være. MoSCoW skal også diskuteres hvordan vi skal, om vi skal lave MoSCoW på use cases og derefter lave MoSCoW på furps+.
+Uge 10: Kritiske risici og metode i elaborationsfasen skal færdiggøres. Desuden skal vi få de sidste ting som konklusion og og indledningen til at være skarp.
+
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat Gruppearbejde:** 
+-	Use cases og Program funktionalitet blev sat på plads
+-       Spørgsmål til TV2 møde blev lavet.
