@@ -184,3 +184,76 @@ Vi skal aflevere Inceptions Dokumentet d.19/03, derfor skal vi blive færdig med
 **Referat Gruppearbejde:** 
 - Use cases og Program funktionalitet blev sat på plads
 - Spørgsmål til TV2 møde blev lavet.
+
+## Uge 8
+### Tirsdag 2-03-2021
+
+**Sted:** Zoom
+
+**Tidspunkt:** 08:00 - 10:00
+
+**Forberedelse:** 
+Spørgsmål
+
+
+**Dagsorden:** 
+Møde med TV2.
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat af møde:** 
+
+Indledende foredrag:
+Krediterings området. Dem der laver udsendelsen skal have penge får det, derfor er kreditering vigtig. producenter, kreditteringsdanmark, coda, 
+Der blevet kigget på hvad muligheder der er, men ikke en reel løsning udarbejdet endnu.
+Målet er at automatisere arbejdet, der er en del manuelt arbejde, producenter sender kredit via Word dokument eller andre formater, og ”kreditering folk ” for tv2 manuelt opdater systemet(rulleteksterne), så når rulleteksterne kommer og logoet kommer med til sidst. TV2 vil hellere kvalitet sikre. Begrænset tid, sendeflade 30 sekunder, marketing vil bruge det på andet, ikke reklame, der er regler for hvor mange reklamer man må vise på en dag, henvisning til programmer i stedet, økonomisk gevinst i det, undersøgelser viser folk ikke ser rulletekster, folk går i en biograf og står op når rulleteksterne kommer, en tid der bliver spildt, bruge det mere aktivt, picture in picture teknik bruger netflix, udvikle en løsning hvor deres arbejde kan blive værdsat dem der bliver kreditteret.
+Systemmæssig løsning, play og tvtid, de kigger på hvad systemet skal og oppetid = 99 alt efter hvor kritisk systemet er bliver det højere, performance svartiden skal være så lav som muligt, hvor hurtigt det skal deploteres, hvor hurtigt kan vi lancere produktet, sikkerhed økonomi data skal være korrekt, datakvalitet, support i systemet skal være der, logge hvem der er i systemet og hvem der har lavet hvad.
+Spørgsmål:
+Hvem tilføjer krediteringer, hvem modellere det i det nye system der skal udvikles: det er producenterne og firmaerne selv der lægger data ind, tv2 kvalitet sikre i den forbindelse, de har folk i forvejen, i stedet for at modtage data, skal de kvalitet sikre.
+Krav, 6.9 rapportering, økonomi afdeling opsummering af data, hvad vil de have ud: Der er producenter, stv andre, grupper og identificer hvor mange udsendelser de har lagt op, afrapportering, hvor mange producenter bruger man, hvor mange krediteres inde for et område, kamera lyd osv.
+Der håndteres krediteringer i en hvis grad lige pt, hvordan forgår det? Producenterne sender en mail, med en word til krediterings folk, som manuelt taster det ind i deres krediterings system.
+Hvad gælder god skik, krav til kredit: skal være læsbart, man kan ikke køre igennem det hurtigt, muligt for seer læse, kreditering system gøre det mere læsbart.
+Undersøgt om der interesse i en løsning : Alle var interesserede, kan give en promovering med deres film og hvem står bag det, og få det automatiseret
+Gæster, privatkunde kan bruge systemet: oprettes som bruger i systemet, skal gøres med den bruger man har i play, se hvilke bruger kigger på krediteringer sammen med hvem det er i play, kombinere det sammen. Anbefale hvilke film de skal se.
+Fjerne rulletekster, er der lov om hvordan man skal refere til det for tv2: Lovgivning siger at man skal have en reference.
+Rolle og funktion er den samme. Roller er hvad man bruger hvis der er en person, men også funktion mæssigt, det er begrænset system men man skal kunne tilføje roller.
+Notifikationer kan være overalt: push besked app, web så vil det på websitet, mail sms, bruger meget push
+Er der en bestemt rækkefølge med kredit: Skuespiller ligger først.
+Interessenter, dem der bliver kreditteret, seer, familiemedlemmer og andet andre, kunne henvise og reklamere at man har lavet lyd for tv2
+De har nogle interne servicer, kreditsystemet vil spørge, giv mig programmer for en dag, navnet på udsendelsen info om kredit, lave en visning  på gui hvilke nye programmer bliver vist, json fil
+Hvilken målgruppe har tv2: Deres danske seer er deres målgruppe.
+Kan man introducere en qr kode? ja i hjørnet af tv, picture in picture for at man kan se det, dem der gerne vil se rulletekser er måske oppe i årene, er qr kode en god ide til dem?
+Hvilken rolle har samrådet for ophavsret, er der nogle der godkender, mail eller dokumenterede accept, knap hvor de kan accepteres, er der gpr regler: Ja dem der bliver kreditteret kan selv berrige det, mobilnummer kan man gemme, logning af hvem der gør hvad i systemet hvornår er vigtigt, specielt hvis man ender i en retsag, hvem har pillet ved hvis data.
+Kredit: rolle person, jens jensen, der skal være unik identifier på personer.
+Producenternes ID og produktionsID er det samme. Admin og producenterne selv skal gerne ændre det
+Hvornår et program er vist og hvornår det er oprettet kunne gemmes om et program, epg data kan give de info.
+Målet er at producenter sender kredit til systemet og tv2 kvalitetsikrer
+Man søge på personer, rolle osv, men hva med nøgleord, er der standarde katogoriseringer for programmer bruger kan søge? Det har de, den vil de sende.
+Systemet, en til besøgende en til producenten, 2 systemer samme database er muligt, 1 til producent en til bruger, hvilke risici er der til kreditteringsystemet: datakvalitet nogle skal have penge for det, id og navne er korrekte, jens jensen som lydmand uuID, oppetiden virker, fordi løsningen der er der nu rulletekster er oppe hver gang, så systemet der udvikles skal også være oppe hvergang, ellers er der ingen mening.
+Det kunne være en ide at vise sendetid i systemet: optimale verden epg lever backend, viser præcis hvad der sender hvornår.
+Frivilligt kan indtaste at der vises email og telefonnummer osv i systemet.
+Usability: GUI’en så pæn og brugervenligt som muligt
+Hvordan testes hvad der er brugervenligt: hvor hurtigt kan man finde en funktion. 
+Personer skal kunne redigere i deres egne kreditteringer? Ja sårn kan man designe det men det ville ikke give god data sikkerhed. 
+Når man søger på personer, skal der være hva de har medvirket i
+Et opslagsystem så man kan finde sig selv, og integrering med tv2play, kreditteringsdanmark betaler de ting der skal betales.
+
+
+
+## Uge 8
+### Tirsdag 2-03-2021
+
+**Sted:** Discord
+
+**Tidspunkt:** 10:00 - 14:00
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+Kravprioriteringen og færdiggørelsen af kravspecifikation skal påbegyndes. De supplerende krav blev startet, moscow af alle kravene blev lavet.
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat Gruppearbejde:** 
+- De supplerende krav blev startet
+- MoSCoW af alle kravene blev nået halvvejs med.
