@@ -252,8 +252,7 @@ Spørgsmål:
 **Forberedelse:** 
 
 **Dagsorden:** 
-Kravprioriteringen og færdiggørelsen af kravspecifikation skal påbegyndes. De supplerende krav blev startet, moscow af alle kravene blev lavet.
-
+Kravprioriteringen og færdiggørelsen af kravspecifikation skal påbegyndes. 
 **Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
 
 **Referat Gruppearbejde:** 
