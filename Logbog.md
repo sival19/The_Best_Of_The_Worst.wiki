@@ -185,8 +185,9 @@ Vi skal aflevere Inceptions Dokumentet d.19/03, derfor skal vi blive færdig med
 - Use cases og Program funktionalitet blev sat på plads
 - Spørgsmål til TV2 møde blev lavet.
 
-## Uge 8
-### Tirsdag 2-03-2021
+
+## Uge 9
+### Tirsdag 02-03-2021
 
 **Sted:** Zoom
 
@@ -242,19 +243,21 @@ Spørgsmål:
 
 
 
-## Uge 8
-### Tirsdag 2-03-2021
+## Uge 9
+### Tirsdag 05-03-2021
 
 **Sted:** Discord
 
-**Tidspunkt:** 10:00 - 14:00
+**Tidspunkt:** 08:30 - 14:00
 
 **Forberedelse:** 
 
 **Dagsorden:** 
-Kravprioriteringen og færdiggørelsen af kravspecifikation skal påbegyndes. 
+
 **Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
 
 **Referat Gruppearbejde:** 
-- De supplerende krav blev startet
-- MoSCoW af alle kravene blev nået halvvejs med.
+- Færdiggørelse af Moscow
+- Udarbejdet dagsorden til næste møde
+- Startet på tværfaglig viden samt "metode i elaborationsfasen"
+
