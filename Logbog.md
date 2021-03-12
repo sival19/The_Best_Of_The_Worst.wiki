@@ -261,3 +261,47 @@ Spørgsmål:
 - Udarbejdet dagsorden til næste møde
 - Startet på tværfaglig viden samt "metode i elaborationsfasen"
 
+## Uge 10
+### Tirsdag 09-03-2021
+
+**Sted:** Discord
+
+**Tidspunkt:** 08:30 - 14:00
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+Opfølgning på aktionspunkter fra forrige møde
+Beskeder fra vejleder*
+UseCase
+Ramme analyse og begrænsninger i projektet
+Rusland krav
+Suplerende krav
+Tværfaglig viden
+Resourcer 
+Evt. rissici
+efter vejledermøde
+Nye aktionspunkter til næste møde. Hvem gør hvad.
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat Gruppearbejde:** 
+- Use case diagram blev opdateret
+- Rettede de små ting der blev nævn til mødet med vejleder.
+
+## Uge 10
+### Fredag 12-03-2021
+
+**Sted:** Discord
+
+**Tidspunkt:** 08:30 - 12:00
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat Gruppearbejde:** 
+- Fik inceptionsdokumentet gjort klar til review.
+- Gennemgå checkliste for inceptionsdokument
