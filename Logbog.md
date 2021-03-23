@@ -305,3 +305,54 @@ Nye aktionspunkter til næste møde. Hvem gør hvad.
 **Referat Gruppearbejde:** 
 - Fik inceptionsdokumentet gjort klar til review.
 - Gennemgå checkliste for inceptionsdokument
+
+## Uge 11
+### Tirsdag 16-03-2021
+
+**Sted:** Discord
+
+**Tidspunkt:** 08:30 - 14:00
+
+**Forberedelse:** 
+
+**Dagsorden:** Fremlægge review og modtag review fra projektgrupper
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat Gruppearbejde:** 
+- Fik fremlagt review fra projektgrupperne.
+- Gennemgik rettelserne og rettede inceptionsdokumentet til.
+
+## Uge 11
+### Fredag 19-03-2021
+
+**Sted:** Discord
+
+**Tidspunkt:** 08:30 - 12:00
+
+**Forberedelse:** 
+
+**Dagsorden:** Aflevere Inceptionsdokument.
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat Gruppearbejde:** 
+- Gruppen lavede de sidste rettelser til inceptionsdokumentet og formattterede dokumentet.
+- Gruppen afleverede inceptionsdokumentet på itslearning.
+
+## Uge 12
+### Tirsdag 23-03-2021
+
+**Sted:** Discord
+
+**Tidspunkt:** 08:30 - 14:00
+
+**Forberedelse:** 
+
+**Dagsorden:** Påbegynde elaborationsfasen og analysere klassekandidater og attributter
+
+**Tilstede:** Fuad, Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat Gruppearbejde:** 
+- Gruppen påbegyndte arbejdet i elaborationsfasen. 
+- Gruppen analyserede brugsmønstrene og fandt frem til mulige klassekandidater
