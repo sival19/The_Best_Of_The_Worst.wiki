@@ -17,7 +17,7 @@
 ## Uge 6
 ### Tirsdag 09-02-2021
 
-**Sted:** Discord
+**Sted:** Discord/Teams
 
 **Tidspunkt:** 08:00 - 14:00
 
@@ -52,7 +52,7 @@
 ## Uge 7
 ### Tirsdag 16-02-2021
 
-**Sted:** Discord
+**Sted:** Discord/Teams
 
 **Tidspunkt:** 08:00 - 14:00
 
@@ -246,7 +246,7 @@ Spørgsmål:
 ## Uge 9
 ### Tirsdag 05-03-2021
 
-**Sted:** Discord
+**Sted:** Discord/Teams
 
 **Tidspunkt:** 08:30 - 14:00
 
@@ -264,7 +264,7 @@ Spørgsmål:
 ## Uge 10
 ### Tirsdag 09-03-2021
 
-**Sted:** Discord
+**Sted:** Discord/Teams
 
 **Tidspunkt:** 08:30 - 14:00
 
@@ -309,7 +309,7 @@ Nye aktionspunkter til næste møde. Hvem gør hvad.
 ## Uge 11
 ### Tirsdag 16-03-2021
 
-**Sted:** Discord
+**Sted:** Discord/Teams
 
 **Tidspunkt:** 08:30 - 14:00
 
@@ -343,7 +343,7 @@ Nye aktionspunkter til næste møde. Hvem gør hvad.
 ## Uge 12
 ### Tirsdag 23-03-2021
 
-**Sted:** Discord
+**Sted:** Discord/Teams
 
 **Tidspunkt:** 08:30 - 14:00
 
@@ -356,3 +356,33 @@ Nye aktionspunkter til næste møde. Hvem gør hvad.
 **Referat Gruppearbejde:** 
 - Gruppen påbegyndte arbejdet i elaborationsfasen. 
 - Gruppen analyserede brugsmønstrene og fandt frem til mulige klassekandidater
+
+## Uge 14
+### Tirsdag 06-04-2021
+
+**Sted:** Discord/Teams
+
+**Tidspunkt:** 08:30 - 14:00
+
+**Forberedelse:** Vi skulle alle lave hver vores sekvensdiagram i påsken.
+
+**Dagsorden:** Ingen
+
+**Tilstede:** Fuad(Lufthavn), Jeppe, Nicolaj, Simon, Simonas, Valon
+
+**Referat:** Vi gennemgik vores diagrammer og finjusterede dem. Vi gennemgik diagrammer med vejleder og blev lidt i tvivl om der skulle vises de 3 lag. Nogen af os aftalte at snakke med Lone om fredagen.
+
+## Uge 15
+### Tirsdag 13-04-2021
+
+**Sted:** Discord/Teams
+
+**Tidspunkt:** 08:30 - 14:00
+
+**Forberedelse:**
+
+**Dagsorden:** Ingen
+
+**Tilstede:** Fuad, Jeppe, Nicolaj(SDU), Simon(Forsinket til møde, SDU), Simonas(SDU), Valon
+
+**Referat:** Diskuteret Fuads ændringer til sekvensdiagrammer, fik rettet småfejl. Fjernede rettigheder og lavede det om til "isAdmin" boolean eller enum.
